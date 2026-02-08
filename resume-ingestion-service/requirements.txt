@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+docx2txt
+requests
+redis
+psycopg2-binary
+boto3
+sqlalchemy
